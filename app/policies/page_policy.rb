@@ -21,6 +21,22 @@ class PagePolicy < ApplicationPolicy
     true
   end
 
+  def enjoue?
+    true
+  end
+
+  def cyrille_pierre?
+    true
+  end
+
+  def marc_thomas?
+    true
+  end
+
+  def loic_laplagne?
+    true
+  end
+
   def dashboard?
     user.admin?
   end

@@ -7,15 +7,14 @@ Rails.application.routes.draw do
     end
   end
   root to: "pages#home"
-  
-  resources :boxes, only: [:index, :show, :new, :create, :edit, :update] do
+
+  resources :boxes, only: [:index, :show, :new, :create, :edit, :update, :destroy] do
     resources :toys, only: [:new, :create]
     member do
       patch :toggle_empty
     end
   end
 
-  resources :boxes, only: [:destroy]
   resources :toys, only: [:index, :show, :destroy, :edit, :update] do
     member do
       get :verify

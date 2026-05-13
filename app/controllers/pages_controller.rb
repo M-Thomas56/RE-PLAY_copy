@@ -17,15 +17,19 @@ class PagesController < ApplicationController
   end
 
   def enjoue
+    authorize :page, :enjoue?
   end
 
   def cyrille_pierre
+    authorize :page, :cyrille_pierre?
   end
 
   def marc_thomas
+    authorize :page, :marc_thomas?
   end
 
   def loic_laplagne
+    authorize :page, :loic_laplagne?
   end
   
   def export_csv
